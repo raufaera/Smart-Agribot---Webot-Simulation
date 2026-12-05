@@ -1,0 +1,10 @@
+{
+  "mission": "full",
+  "route": "showcase",
+  "speed": "detailed",
+  "custom_seconds_per_day": 12,
+  "moisture_threshold": 35,
+  "camera_period_ms": 128,
+  "visual_update_seconds": 0.8,
+  "shadows": true
+}

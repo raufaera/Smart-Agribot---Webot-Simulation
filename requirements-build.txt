@@ -1,0 +1,2 @@
+# Only required to regenerate the bundled textures with build_world.py.
+Pillow>=10
