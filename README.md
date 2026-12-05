@@ -1,2 +1,30 @@
-# Smart Agribot - Webot Simulation 
-A Webots-based autonomous agricultural robot simulation built with Python, OpenCV, and PyTorch. Features simulated crop monitoring, autonomous navigation, irrigation, fertilization, pest/weed management, harvesting, and dynamic crop lifecycle management.
+# Smart AgriBot
+
+A Webots-based autonomous agricultural robot simulation designed to automate farming operations.
+
+## Key Features
+- Autonomous navigation
+- Crop monitoring
+- Irrigation and fertilization
+- Pest and weed management
+- Harvesting simulation
+
+## Technologies Used
+- Python
+- Webots
+- OpenCV
+- PyTorch
+- NumPy
+- Pandas
+- Streamlit
+- SQLite
+
+## My Contributions
+**Webots Integration & Runtime Management**
+- Developed simulation startup and environment configuration.
+- Managed runtime integration and simulation execution.
+- Worked on sensor, motor, and scene-update integration.
+- Handled mission configuration and runtime outputs.
+
+## Project Type
+Academic Project | Autonomous Agricultural Robotics
