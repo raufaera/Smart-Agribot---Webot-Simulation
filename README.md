@@ -87,6 +87,29 @@ See [verification results](docs/VERIFICATION.md) for the recorded runs and [mode
 
 The project runs offline. Regenerating the visual assets or retraining the small optical classifier requires Pillow. Use `python -m pip install -r requirements-build.txt` in a development environment, then `python build_world.py` or `python -m design.train_vision`. Existing runtime assets are bundled.
 
+
 ## Team ownership
 
 The implementation lives under `team/`. Each member folder has a `WORK.md` with responsibilities and a file list. Run the existing project launchers from this directory. The `agri` and `design` packages expose the member-owned modules under their existing import names. Worlds, generated assets, model data, tests and launch entry points are shared.
+## Technologies & Tools
+
+- Python
+- Webots R2025a
+- OpenCV
+- PyTorch
+- NumPy
+- Pandas
+- Tkinter
+- Git & GitHub
+
+## My Contributions
+
+**Role: Webots Integration & Runtime Management**
+
+- Integrated the agricultural rover with the Webots simulation environment.
+- Worked on simulation startup, configuration and runtime management.
+- Managed sensor and motor integration.
+- Contributed to scene updates and mission execution.
+- Worked on simulation settings and runtime outputs.
+
+
